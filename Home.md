@@ -1,6 +1,6 @@
 Welcome to the Interplanetary Initiative Lab Wiki. This wiki contains a lot more of the technical information pertaining to the lab. 
 
-# Prominent Equipment
+# Prominent Features
 ## Vibration Testing System
 This system consists of an electronic dynamic shaker and its associated components. <a/>
 It is capable of meeting various Cubesat Launch Provider's Vibration Requirements.
@@ -9,6 +9,10 @@ It is capable of meeting various Cubesat Launch Provider's Vibration Requirement
 ## T-Vac
 Our lab features a large vacuum chamber with temperature control.
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/vac_photos/IMG_2642.jpeg" width="60%" height="60%"/> 
+
+## Electronics Lab
+Contains equipment to assist with the assembly of space related microelectronics.
+
 
 
 
