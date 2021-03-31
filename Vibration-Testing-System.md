@@ -2,7 +2,7 @@
 This document summarizes the specifications and pertinent information with regards to the newly received Vibration Testing System.
 
 # Shaker Photos:
-![Missing Shaker 1 Photo](/images/shaker_photos/thumbnail_image10.jpg)
+![Missing Shaker 1 Photo](https://github.com/InterplanetaryLab/Members/blob/master/images/shaker_photos/thumbnail_image10.jpg)
 
 
 
