@@ -8,8 +8,8 @@ It is capable of meeting various Cubesat Launch Provider's Vibration Requirement
 ![Missing Shaker 1 Photo](https://github.com/InterplanetaryLab/Members/blob/master/images/shaker_photos/thumbnail_image10.jpg)
 
 ## T-Vac
-Our lab features a large vacuum chamber with temperature control.
-<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/vac_photos/IMG_2642.jpeg" width="60%" height="60%"/> 
+Large 1m^3 vacuum chamber. Temperature control to cryogenic levels currently under development for Fall 2021.
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/vac_photos/IMG_2642.jpeg" width="30%" height="30%"/> 
 
 ## Electronics Lab
 Contains equipment to assist with the assembly of space related microelectronics.
