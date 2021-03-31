@@ -1,1 +1,1 @@
-Welcome to the Members wiki!
+Welcome to the Interplanetary Initiative Lab Wiki. This wiki contains a lot more of the technical information pertaining to the lab. 
