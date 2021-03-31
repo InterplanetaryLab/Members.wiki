@@ -1,5 +1,5 @@
-# Summary
-This document summarizes the specifications and pertinent information with regards to the newly received Vibration Testing System.
+Labworks Cubesat vibe testing system. 
+
 # Vibration Specifications:
  - Max Force: 350lb RMS
  - Max acceleration: 70 gRMS
