@@ -1,2 +1,37 @@
 # Summary
-This page summarizes the capabilities of the Hardware Lab
+This page summarizes the capabilities of the Hardware Lab.
+
+# Photos
+## General Overview:
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/GOPR6849.JPG" width="100%" height="100%"/> 
+
+# Equipment
+- Wen Drill Press
+- Ryobi Drill Press 
+- Vacuum Chamber
+    - 3x10^-3 Torr
+    - 1m x 1m x 1m inside
+    - Interior Light
+    - See T-Vac Page for more details
+- Vibe System
+    - See Vibe Table Page
+    - Usable by End of April 2021
+- Liquid Nitrogen Dewar
+    - Cryogenic Apron, Gloves and Face shield
+- Tool Chest
+    - Drill
+    	- Large assortment of drill bit sizes
+    - Circular Saw
+    - Hammer and Mallet
+    - Heliocoils and thread taps
+    - Clamps
+    - Hacksaw
+    - Adjustable wrenches
+    - Socket head ratchet wrench set
+    - Allen Wrenches
+    - Heat Gun
+    - Dremel
+    - Glue Gun
+    - Various Tapes(Duct tape included)
+    - Fume Hood
+    - Air Compressor
