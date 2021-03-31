@@ -1,4 +1,4 @@
-Labworks Cubesat vibe testing system. 
+Labworks Cubesat vibe testing system. (In Installation Phase. Operational by end of April 2021).
 
 # Vibration Specifications:
  - Max Force: 350lb RMS
