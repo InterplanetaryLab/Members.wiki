@@ -8,7 +8,7 @@ It is capable of meeting various Cubesat Launch Provider's Vibration Requirement
 
 ## T-Vac
 Our lab features a large vacuum chamber with temperature control.
-![Missing T-Vac Photo](https://github.com/InterplanetaryLab/Members/blob/master/images/vac_photos/IMG_2642.jpeg)
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/vac_photos/IMG_2642.jpeg" width="60%" height="60%"/> 
 
 
 
