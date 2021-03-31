@@ -4,10 +4,14 @@ This document summaries the various specifications regarding the Electronics Sec
 # Photos
 ## General View
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/elec-lab/elec-lab.png"/>
+
 ## Soldering/Reworking & Board Assembly
+
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/elec-lab/solder.jpg" width="60%" height="60%"/>
+
 ## Testing Stations
-<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/elec-lab/diag.jpg width="60%" height="60%"/>
+
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/elec-lab/diag.jpg" width="60%" height="60%"/>
 
 # Equipment
 - 6 Electronic work stations
