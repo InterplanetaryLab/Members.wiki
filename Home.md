@@ -13,6 +13,11 @@ Our lab features a large vacuum chamber with temperature control.
 ## Electronics Lab
 Contains equipment to assist with the assembly of space related microelectronics.
 
+## Hardware Lab
+Contains various equipment to assist with the assembly of space related components.
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/GOPR6849.JPG" width="60%" height="60%"/> 
+
+
 
 
 
