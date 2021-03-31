@@ -4,7 +4,7 @@ The IILab is a cross between a university training cubesat lab, a maker space, a
 
 ## Vibration Testing System
 This system consists of an electronic dynamic shaker and its associated components. <a/>
-It is capable of meeting various Cubesat Launch Provider's Vibration Requirements.
+It is capable of meeting various Cubesat Launch Provider's Vibration Requirements. (In Installation Phase. Operational by end of April 2021)
 ![Missing Shaker 1 Photo](https://github.com/InterplanetaryLab/Members/blob/master/images/shaker_photos/thumbnail_image10.jpg)
 
 ## T-Vac
