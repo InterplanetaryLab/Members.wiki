@@ -15,7 +15,7 @@ Contains equipment to assist with the assembly of space related microelectronics
 
 ## Hardware Lab
 Contains various equipment to assist with the assembly of space related components.
-<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/GOPR6849.JPG" width="60%" height="60%"/> 
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/GOPR6849.JPG" width="80%" height="80%"/> 
 
 
 
