@@ -20,7 +20,7 @@ Contains various equipment to assist with the assembly of space related hardware
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/GOPR6849.JPG" width="100%" height="100%"/> 
 
 ## Cleanroom
-Separate room dedicated to handling sensitive components and hardware.
+Separate room dedicated to handling sensitive components.
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/clean-room/clean1.jpg" width="80%" height="80%"/>
 
 
