@@ -3,10 +3,7 @@ This document summarizes the specifications and pertinent information with regar
 
 # Shaker Photos:
 ![Missing Shaker 1 Photo](https://github.com/InterplanetaryLab/Members/blob/master/images/shaker_photos/thumbnail_image10.jpg)
-
-
-
-
+![Missing Shaker 2 Photo](https://github.com/InterplanetaryLab/Members/blob/master/images/shaker_photos/thumbnail_image8.jpg)
 
 # Component Breakdown
 The Vibration System Consists of [Labworks Cubesat Vibration System](https://www.labworks-inc.com/CubeSat_Test_Systems/CubeSat_Test_Station.htm) with an upgrade shaker.
