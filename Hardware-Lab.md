@@ -18,6 +18,8 @@ This page summarizes the capabilities of the Hardware Lab.
 - Wen Drill Press
 - Ryobi Drill Press 
 - Various Workbenches
+- Thermal Chamber
+    - Thermotron S1.2 Mini Max (Installation in late April 2021)
 - Vacuum Chamber
     - 3x10^-3 Torr
     - 1m x 1m x 1m inside
