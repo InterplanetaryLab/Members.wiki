@@ -1,5 +1,4 @@
-# Summary
-This page details the clean room specifications and equipment.
+This room is a 100 sq ft room dedicated to clean assembly. A particle counter is used to monitor surfaces. A basic protocol prescribes usage, cleaning, and protective garments.
 
 # Pictures
 ## Overview
