@@ -13,6 +13,9 @@ This document summaries the various specifications regarding the Electronics Sec
 
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/elec-lab/diag.jpg" width="60%" height="60%"/>
 
+## 3D Printers
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/elec-lab/printer.jpg" width="60%" height="60%"/>
+
 # Equipment
 - 6 Electronic work stations
     - Over head lighting 
