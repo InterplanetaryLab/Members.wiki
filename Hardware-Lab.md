@@ -5,6 +5,9 @@ This page summarizes the capabilities of the Hardware Lab.
 ## General Overview:
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/GOPR6849.JPG" width="100%" height="100%"/> 
 
+## Fume Hood
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/fume.jpg" width="60%" height="60%"/>
+
 # Equipment
 - Wen Drill Press
 - Ryobi Drill Press 
