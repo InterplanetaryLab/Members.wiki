@@ -11,7 +11,7 @@ Labworks Cubesat vibe testing system. (In Installation Phase. Operational by end
 ![Missing Shaker 2 Photo](https://github.com/InterplanetaryLab/Members/blob/master/images/shaker_photos/thumbnail_image8.jpg)
 
 # Component Breakdown
-The Vibration System Consists of [Labworks Cubesat Vibration System](https://www.labworks-inc.com/CubeSat_Test_Systems/CubeSat_Test_Station.htm) with an upgrade shaker.
+The Vibration System Consists of [Labworks Cubesat Vibration System](https://www.labworks-inc.com/CubeSat_Test_Systems/CubeSat_Test_Station.htm) with an upgraded shaker.
 ## System Components - dLW127.153-500 Electrodynamics Shaker System.
  - Electrodynamics Shaker - ET-127
  - Power Amplifier - dPA-153-7
