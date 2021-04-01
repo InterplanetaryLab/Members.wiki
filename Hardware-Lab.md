@@ -2,7 +2,7 @@
 This page summarizes the capabilities of the Hardware Lab.
 
 # Photos
-## General Overview:
+## Overview
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/GOPR6849.JPG" width="100%" height="100%"/> 
 
 ## Drill Press
