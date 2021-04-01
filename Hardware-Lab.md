@@ -5,12 +5,19 @@ This page summarizes the capabilities of the Hardware Lab.
 ## General Overview:
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/GOPR6849.JPG" width="100%" height="100%"/> 
 
+## Drill Press
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/drill-press.jpg" width="60%" height="60%"/>
+
+## Tool Storage
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/chest.jpg" width="60%" height="60%"/>
+
 ## Fume Hood
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/fume.jpg" width="60%" height="60%"/>
 
 # Equipment
 - Wen Drill Press
 - Ryobi Drill Press 
+- Various Workbenches
 - Vacuum Chamber
     - 3x10^-3 Torr
     - 1m x 1m x 1m inside
