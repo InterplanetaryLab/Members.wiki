@@ -9,7 +9,7 @@ It is capable of meeting various Cubesat Launch Provider's Vibration Requirement
 
 ## T-Vac
 Large 1m^3 vacuum chamber. Temperature control to cryogenic levels currently under development for Fall 2021.
-<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/vac_photos/IMG_2642.jpeg" width="30%" height="30%"/> 
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/vac_photos/IMG_2642.jpeg" width="50%" height="50%"/> 
 
 ## Electronics Lab
 Contains equipment to assist with the assembly of space related microelectronics.
