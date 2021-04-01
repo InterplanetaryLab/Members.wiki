@@ -4,6 +4,7 @@ This document summaries the specifications pertaining to the Vacuum Chamber.
 # Photos
 ## Overview
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/vac_photos/IMG_2642.jpeg" width="60%" height="60%"/>
+
 ## In Use
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/vac_photos/in-use.jpg" width="50%" height="50%"/>
 
