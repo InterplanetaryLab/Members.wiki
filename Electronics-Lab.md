@@ -51,9 +51,9 @@ This document summaries the various specifications regarding the Electronics Sec
     - Raise 3D Pro 2
       - 300mm x 300mm x 300mm Print bed; Heated Bed; various print materials
     - Maker Bot Replicator 2X
-	- Heated bed; various pint plastics
+	- Heated bed; various plastics
     - Formlabs Form 3 SLA Printer
   - 145mm x 145mm x 185mm Print bed
     - Formlabs Alcohol Washbasin
     - Formlabs Curing Station
-
+- Compressed Gas Storage

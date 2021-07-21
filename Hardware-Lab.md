@@ -19,7 +19,8 @@ This page summarizes the capabilities of the Hardware Lab.
 - Ryobi Drill Press 
 - Various Workbenches
 - Thermal Chamber
-    - Thermotron S1.2 Mini Max (Installation in late April 2021)
+    - Thermotron S1.2 Mini Max
+    - See Thermal Chamber Page for more details
 - Vacuum Chamber
     - 3x10^-3 Torr
     - 1m x 1m x 1m inside
@@ -27,7 +28,6 @@ This page summarizes the capabilities of the Hardware Lab.
     - See T-Vac Page for more details
 - Vibe System
     - See Vibe Table Page
-    - Usable by End of April 2021
 - Liquid Nitrogen Dewar
     - Cryogenic Apron, Gloves and Face shield
 - Tool Chest
