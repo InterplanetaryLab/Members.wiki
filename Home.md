@@ -4,8 +4,8 @@ The IILab is a cross between a university training cubesat lab, a maker space, a
 
 ## Vibration Testing System
 This system consists of an electronic dynamic shaker and its associated components. <a/>
-It is capable of meeting various Cubesat Launch Provider's Vibration Requirements. (In Installation Phase. Operational by end of April 2021)
-![Missing Shaker 1 Photo](https://github.com/InterplanetaryLab/Members/blob/master/images/shaker_photos/thumbnail_image10.jpg)
+It is capable of meeting various Cubesat Launch Provider's Vibration Requirements. (Operational. Waiting on fixture)
+![Missing Shaker 1 Photo](https://github.com/InterplanetaryLab/Members/blob/master/images/shaker_photos/shaker_photo_1.jpg)
 
 ## T-Vac
 Large 1m^3 vacuum chamber. Temperature control to cryogenic levels currently under development for Fall 2021.
@@ -23,8 +23,6 @@ Contains various equipment to assist with the assembly of space related hardware
 Separate room dedicated to handling sensitive components.
 <img src="https://github.com/InterplanetaryLab/Members/blob/master/images/clean-room/clean1.jpg" width="80%" height="80%"/>
 
-
-
-
-
-
+## Thermal Chamber
+Thermal Chamber for high and low temperature testing.
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/thermal_chamber_photos/out_side.jpg" width="80%" height="80%"/>
