@@ -1,9 +1,13 @@
 Labworks Cubesat vibe testing system. (Operational but waiting on final fixture)
 
 # Vibration Specifications:
- - Max Force: 350lb RMS
- - Max acceleration: 70 gRMS
+ - Max Random Force: 350lbf RMS
+ - Max Sine Force: 500lbf pk
+ - Max Shock Force: 1000lbf pk
  - Frequency Range: 2 - 3000 Hz
+ - Max displacement:
+ 	- Continous pk-pk: 1 inch
+	- Between stops: 1.2 inchs
  - Capable of Meeting Various Cubesat Launch Provider's Vibration Specifications.
 
 # Overall Shaker Photo

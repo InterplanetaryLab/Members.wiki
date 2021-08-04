@@ -57,3 +57,4 @@ This document summaries the various specifications regarding the Electronics Sec
     - Formlabs Alcohol Washbasin
     - Formlabs Curing Station
 - Compressed Gas Storage
+    - Capable of storing 4 cylinders (4 to 12 inches in diameter)
