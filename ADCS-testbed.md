@@ -4,7 +4,7 @@ This document summarizes the various features of the in-progress ADCS Testbed.
 # Photos
 
 ## Overall View
-<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/test_bed/overall.jpg" width="50%" height="50%"/>
+<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/test_bed/overall.jpg" width="80%" height="80%"/>
 
 # Uniform Magnetic Field Generation:
  - 1-D Uniform Magnetic Field Generation
