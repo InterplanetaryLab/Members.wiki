@@ -1,6 +1,6 @@
 Welcome to the Interplanetary Initiative Lab Wiki. This wiki contains technical information pertaining to the lab. 
 
-The IILab is a cross between a university training cubesat lab, a maker space, and an R&D laboratory. The 6000 sq ft facility includes collaboration space, electronics development, fabrication, assembly and test.  Test facilities include a cubesat shaker table, a thermal vacuum chamber, a small clean room, a roof deck, and air-bearing attitude test.  Some of these facilities are operational now, others are under development.  To get involved as a student, ASU faculty, or commercial partner see our [web site](interplanetary.asu.edu/Lab).
+The IILab is a cross between a university training cubesat lab, a maker space, and an R&D laboratory. The 6000 sq ft facility includes collaboration space, electronics development, fabrication, assembly and test.  Test facilities include a cubesat shaker table, a thermal vacuum chamber, a small clean room, a roof deck, and air-bearing attitude test.  Some of these facilities are operational now, others are under development.  To get involved as a student or ASU faculty, see the following [web site](https://interplanetary.asu.edu/StudentLab). To get involved as a corporate partner, see the following [web site](https://interplanetary.asu.edu/LabMembers).
 
 ## Lab Rules
 1. To work in the lab one must be a current IILab User, see below. Visitors are ok but can't use any equipment until registered as a User. 
