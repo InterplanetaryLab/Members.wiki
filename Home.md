@@ -27,30 +27,16 @@ Super-users have all privileges of a User but are granted door access to the lab
 2. Report anything out of the ordinary to lifeguards and Danny.
 3. Regular Users may be present but _only if directly under the supervision of the Super user_.
 
-# Equipment
+# Equipment & Facilities 
 
 ## [Vibration Testing System](https://github.com/InterplanetaryLab/Members/wiki/Vibration-Testing-System)
-Consists of an electronic dynamic shaker and its associated components. <a/>
-It is capable of meeting various Cubesat Launch Provider's Vibration Requirements. (Operational. Waiting on fixture)
-<a/>
-<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/shaker_photos/shaker_photo_1.jpg" width="80%" height="80%"/> 
 
 ## [Thermal vacuum](https://github.com/InterplanetaryLab/Members/wiki/Thermal-Chamber) 
-Large 1m^3 vacuum chamber. Feed throughs and temperature control currently under development for Fall 2021.
-<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/vac_photos/IMG_2642.jpeg" width="80%" height="80%"/> 
 
 ## [Electronics Lab](https://github.com/InterplanetaryLab/Members/wiki/Electronics-Lab)
-Contains equipment to assist with the assembly of space related microelectronics.
-<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/elec-lab/elec-lab.png" width="80%" height="80%"/>
 
-## [Hardware Lab](https://github.com/InterplanetaryLab/Members/wiki/Hardware-Lab)
-Contains various equipment to assist with the assembly of space related hardware.
-<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/hw-lab/GOPR6849.JPG" width="80%" height="80%"/> 
+## [Hardware Lab](https://github.com/InterplanetaryLab/Members/wiki/Hardware-Lab) 
 
 ## [Cleanroom](https://github.com/InterplanetaryLab/Members/wiki/Clean-Room)
-Separate room dedicated to handling sensitive components.
-<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/clean-room/clean1.jpg" width="80%" height="80%"/>
 
 ## [Thermal Chamber](https://github.com/InterplanetaryLab/Members/wiki/Thermal-Chamber)
-Thermal Chamber for high and low temperature baking and testing.
-<img src="https://github.com/InterplanetaryLab/Members/blob/master/images/thermal_chamber_photos/out_side.jpg" width="80%" height="80%"/>
