@@ -31,7 +31,7 @@ Super-users have all privileges of a User but are granted door access to the lab
 
 ## [Vibration Testing System](https://github.com/InterplanetaryLab/Members/wiki/Vibration-Testing-System)
 
-## [Thermal Vacuum](https://github.com/InterplanetaryLab/Members/wiki/Thermal-Chamber) 
+## [Thermal Vacuum](https://github.com/InterplanetaryLab/Members/wiki/T-VAC) 
 
 ## [Electronics Lab](https://github.com/InterplanetaryLab/Members/wiki/Electronics-Lab)
 
