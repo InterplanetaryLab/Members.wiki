@@ -29,14 +29,14 @@ Super-users have all privileges of a User but are granted door access to the lab
 
 # Equipment & Facilities 
 
-## [Vibration Testing System](https://github.com/InterplanetaryLab/Members/wiki/Vibration-Testing-System)
+ - [Vibration Testing System](https://github.com/InterplanetaryLab/Members/wiki/Vibration-Testing-System)
 
-## [Thermal Vacuum](https://github.com/InterplanetaryLab/Members/wiki/T-VAC) 
+ - [Thermal Vacuum](https://github.com/InterplanetaryLab/Members/wiki/T-VAC) 
 
-## [Electronics Lab](https://github.com/InterplanetaryLab/Members/wiki/Electronics-Lab)
+ - [Electronics Lab](https://github.com/InterplanetaryLab/Members/wiki/Electronics-Lab)
 
-## [Hardware Lab](https://github.com/InterplanetaryLab/Members/wiki/Hardware-Lab) 
+ - [Hardware Lab](https://github.com/InterplanetaryLab/Members/wiki/Hardware-Lab) 
 
-## [Cleanroom](https://github.com/InterplanetaryLab/Members/wiki/Clean-Room)
+ - [Cleanroom](https://github.com/InterplanetaryLab/Members/wiki/Clean-Room)
 
-## [Thermal Chamber](https://github.com/InterplanetaryLab/Members/wiki/Thermal-Chamber)
+ - [Thermal Chamber](https://github.com/InterplanetaryLab/Members/wiki/Thermal-Chamber)
