@@ -1,6 +1,25 @@
 Welcome to the Interplanetary Initiative Lab Wiki. This wiki contains technical information pertaining to the lab. 
 
-The IILab is a cross between a university training cubesat lab, a maker space, and an R&D laboratory. The 6000 sq ft facility includes collaboration space, electronics development, fabrication, assembly and test.  Test facilities include a cubesat shaker table, a thermal vacuum chamber, a small clean room, a roof deck, and air-bearing attitude test.  Some of these facilities are operational now, others are under development.  To get involved as a student or ASU faculty, see the following [web site](https://interplanetary.asu.edu/StudentLab). To get involved as a corporate partner, see the following [web site](https://interplanetary.asu.edu/LabMembers).
+The IILab is a cross between a university training cubesat lab, a maker space, and an R&D laboratory. The 6000 sq ft facility includes collaboration space, electronics development, fabrication, assembly and test.  Test facilities include a cubesat shaker table, a thermal vacuum chamber, a small clean room, a roof deck, and air-bearing attitude test.  Some of these facilities are operational now, others are under development.  
+
+[Student Signup](https://interplanetary.asu.edu/StudentLab). 
+
+[Corporate/Affiliate Signup](https://interplanetary.asu.edu/LabMembers).
+
+## Location
+Tempe Campus<br>
+Sun Devil Hall<br>
+Main Entrance: Palm Walk<br>
+Delivery Entrance: Southwest corner (by arrangement or inquire at main entrance)
+<a href="https://github.com/InterplanetaryLab/Members/blob/master/images/IILab_Location_Map_14April2021.jpg"><img src="https://github.com/InterplanetaryLab/Members/blob/master/images/IILab_Location_Map_14April2021.jpg" width=400px></a>
+
+# Lab Calendar
+Lab Users can access the lab when a II-Lifeguard is present. The [Google Calendar](https://calendar.google.com/calendar/u/2?cid=Y19zcWNpdXFhb2RxM3Q1aGU1MHIxNzc3Zm9wa0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t) tracks when lifeguards are scheduled to be in the lab.
+
+
+# 3D Printer Operation
+When operating the makerbot replicator printer, use the following github repo to export valid g-code (or use makerbot's slicing software).
+[gcode-gen](https://github.com/rpavlik/Rep2x-GCodeSnippets-PrusaSlicer)
 
 ## Lab Rules
 1. To work in the lab one must be a current IILab User, see below. Visitors are ok but can't use any equipment until registered as a User. 
