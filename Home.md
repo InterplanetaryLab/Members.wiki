@@ -26,7 +26,7 @@ What do we do here in the lab?
 We are currently hiring for lab staff positions! 
 If you are interested in the Interplanetary Lab, join the mailing list with the link below! Sign up with your email for updates and notifications on projects, student involvement and job listings:
 
-https://lists.asu.edu/cgi-bin/wa?SUBED1=IILAB-IG&A
+https://lists.asu.edu/cgi-bin/wa?SUBED1=IILAB-IG&A=1
 
 # 3D Printer Operation
 When operating the makerbot replicator printer, use the following github repo to export valid g-code (or use makerbot's slicing software).
