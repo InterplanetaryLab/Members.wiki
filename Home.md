@@ -16,6 +16,17 @@ Delivery Entrance: Southwest corner (by arrangement or inquire at main entrance)
 # Lab Calendar
 Lab Users can access the lab when a II-Lifeguard is present. The [Google Calendar](https://calendar.google.com/calendar/u/2?cid=Y19zcWNpdXFhb2RxM3Q1aGU1MHIxNzc3Zm9wa0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t) tracks when lifeguards are scheduled to be in the lab.
 
+# Hiring
+Want to work on space stuff? Well the Interplanetary Lab might just be up your alley!
+What do we do here in the lab? 
+- Manage and Maintain Interplanetary Lab Space Maker Space on Tempe Campus
+- Develop and Operate Space Environmental Testing Facilities 
+- Design and Build CubeSats with ASU Labs and External Companies
+
+We are currently hiring for lab staff positions! 
+If you are interested in the Interplanetary Lab, join the mailing list below with your email for updates and notifications on projects, student involvement and job listings:
+
+{% embed url="https://lists.asu.edu/cgi-bin/wa?SUBED1=IILAB-IG&A=1" %}
 
 # 3D Printer Operation
 When operating the makerbot replicator printer, use the following github repo to export valid g-code (or use makerbot's slicing software).
